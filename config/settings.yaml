@@ -1,0 +1,15 @@
+app:
+  name: Stock Market Agent
+
+database:
+  url: postgresql+asyncpg://postgres:postgres@db:5432/stockagent
+
+auth:
+  secret_key: supersecretkey
+  algorithm: HS256
+  access_token_expire_minutes: 60
+
+services:
+  backend_url: http://localhost:8000
+  streamlit_url: http://localhost:8501
+  ai_service_url: http://localhost:9000

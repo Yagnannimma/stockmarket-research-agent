@@ -1,1 +1,0 @@
-#implement researcher logic here
